@@ -14,3 +14,8 @@ dependencies = [
     "sqlalchemy[asyncio]>=2.1.9",
     "uvicorn[standard]>=0.54.0",
 ]
+
+[dependency-grouups]
+dev = [
+    "ruff>=0.14.14"
+]
